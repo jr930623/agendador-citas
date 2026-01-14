@@ -1,0 +1,155 @@
+:root {
+  --ac-bg-main: #0a0f1f;
+  --ac-bg-card: #11162a;
+  --ac-primary: #3aa6ff;
+  --ac-secondary: #6d5dfc;
+  --ac-text-main: #e6ecff;
+  --ac-text-muted: #9aa4c7;
+  --ac-success: #2dd4bf;
+  --ac-danger: #f87171;
+  --ac-border: #1f2a44;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #121a3a, var(--ac-bg-main));
+  color: var(--ac-text-main);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.app {
+  width: 100%;
+  max-width: 1100px;
+  background: var(--ac-bg-card);
+  border-radius: 26px;
+  box-shadow: 0 45px 90px rgba(0, 0, 0, 0.65);
+  overflow: hidden;
+}
+
+header {
+  padding: 30px;
+  background: linear-gradient(135deg, var(--ac-primary), var(--ac-secondary));
+  color: #050816;
+}
+
+main {
+  padding: 28px;
+}
+
+.grid-app {
+  display: grid;
+  gap: 26px;
+}
+
+.card {
+  background: #0c132b;
+  border: 1px solid var(--ac-border);
+  border-radius: 22px;
+  padding: 24px;
+}
+
+h2 {
+  margin-top: 0;
+  color: var(--ac-primary);
+}
+
+label {
+  font-size: 0.85rem;
+  color: var(--ac-text-muted);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 13px;
+  border-radius: 14px;
+  border: 1px solid var(--ac-border);
+  background: #060b1e;
+  color: var(--ac-text-main);
+  resize: none;
+}
+
+form {
+  display: grid;
+  gap: 18px;
+}
+
+.row {
+  display: grid;
+  gap: 18px;
+}
+
+button {
+  padding: 14px;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, var(--ac-primary), var(--ac-secondary));
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.small {
+  margin-top: 12px;
+  padding: 8px 12px;
+  font-size: 0.8rem;
+}
+
+.danger {
+  background: var(--ac-danger);
+  color: white;
+}
+
+.message {
+  display: none;
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 14px;
+  font-size: 0.85rem;
+}
+
+.success {
+  background: rgba(45, 212, 191, 0.15);
+  border: 1px solid rgba(45, 212, 191, 0.4);
+  color: var(--ac-success);
+}
+
+.danger.message {
+  background: rgba(248, 113, 113, 0.15);
+  border: 1px solid rgba(248, 113, 113, 0.4);
+}
+
+#admin {
+  display: grid;
+  gap: 14px;
+}
+
+.admin-item {
+  background: #060b1e;
+  border: 1px solid var(--ac-border);
+  border-radius: 16px;
+  padding: 14px;
+  font-size: 0.85rem;
+}
+
+.admin-item small {
+  color: var(--ac-text-muted);
+}
+
+@media (min-width: 900px) {
+  .grid-app {
+    grid-template-columns: 1.3fr 0.7fr;
+  }
+  .row {
+    grid-template-columns: 1fr 1fr;
+  }
+}

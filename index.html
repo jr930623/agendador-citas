@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <link rel="icon" href="ChatGPT Image 11 dic 2025, 08_13_29 a.m..png" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AllComposition | Reservas</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png" />
+
+    <!-- Fuente -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>AllComposition</h1>
+        <span>Sistema profesional de reservas</span>
+      </header>
+
+      <main class="grid-app">
+        <!-- FORMULARIO -->
+        <section class="card">
+          <h2>Reservar cita</h2>
+
+          <form id="bookingForm">
+            <div class="row">
+              <div>
+                <label>Fecha</label>
+                <input type="date" id="date" required />
+              </div>
+
+              <div>
+                <label>Hora disponible</label>
+                <select id="time" required></select>
+              </div>
+            </div>
+
+            <div class="row">
+              <div>
+                <label>Nombre</label>
+                <input type="text" id="name" required />
+              </div>
+
+              <div>
+                <label>Teléfono</label>
+                <input type="tel" id="phone" required />
+              </div>
+            </div>
+
+            <div>
+              <label>Email</label>
+              <input type="email" id="email" required />
+            </div>
+
+            <!-- 🔹 NUEVO: NOTAS -->
+            <div>
+              <label>Notas / Motivo de la cita</label>
+              <textarea
+                id="notes"
+                rows="3"
+                placeholder="Ej: Reunión de diseño, asesoría, sesión fotográfica..."
+              ></textarea>
+            </div>
+
+            <button type="submit">Confirmar reserva</button>
+          </form>
+
+          <div id="ok" class="message success">
+            Reserva confirmada correctamente
+          </div>
+          <div id="fail" class="message danger">Horario no disponible</div>
+        </section>
+
+        <!-- ADMIN -->
+        <section class="card">
+          <h2>Panel de administración</h2>
+          <div id="admin"></div>
+          <button id="clear" class="small danger">
+            Eliminar todas las reservas
+          </button>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
